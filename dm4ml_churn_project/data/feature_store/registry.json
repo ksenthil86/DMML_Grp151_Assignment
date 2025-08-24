@@ -1,0 +1,151 @@
+{
+  "version": "1.0.0",
+  "source": "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/data/final_data/final_telco.parquet",
+  "features": {
+    "customerID": {
+      "dtype": "categorical",
+      "description": "Unique customer identifier",
+      "version": "1.0.0"
+    },
+    "gender": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'gender'",
+      "version": "1.0.0"
+    },
+    "SeniorCitizen": {
+      "dtype": "numeric",
+      "description": "Auto\u2011registered feature 'SeniorCitizen'",
+      "version": "1.0.0"
+    },
+    "Partner": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'Partner'",
+      "version": "1.0.0"
+    },
+    "Dependents": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'Dependents'",
+      "version": "1.0.0"
+    },
+    "tenure": {
+      "dtype": "numeric",
+      "description": "Auto\u2011registered feature 'tenure'",
+      "version": "1.0.0"
+    },
+    "PhoneService": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'PhoneService'",
+      "version": "1.0.0"
+    },
+    "MultipleLines": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'MultipleLines'",
+      "version": "1.0.0"
+    },
+    "InternetService": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'InternetService'",
+      "version": "1.0.0"
+    },
+    "OnlineSecurity": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'OnlineSecurity'",
+      "version": "1.0.0"
+    },
+    "OnlineBackup": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'OnlineBackup'",
+      "version": "1.0.0"
+    },
+    "DeviceProtection": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'DeviceProtection'",
+      "version": "1.0.0"
+    },
+    "TechSupport": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'TechSupport'",
+      "version": "1.0.0"
+    },
+    "StreamingTV": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'StreamingTV'",
+      "version": "1.0.0"
+    },
+    "StreamingMovies": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'StreamingMovies'",
+      "version": "1.0.0"
+    },
+    "Contract": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'Contract'",
+      "version": "1.0.0"
+    },
+    "PaperlessBilling": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'PaperlessBilling'",
+      "version": "1.0.0"
+    },
+    "PaymentMethod": {
+      "dtype": "categorical",
+      "description": "Auto\u2011registered feature 'PaymentMethod'",
+      "version": "1.0.0"
+    },
+    "MonthlyCharges": {
+      "dtype": "numeric",
+      "description": "Auto\u2011registered feature 'MonthlyCharges'",
+      "version": "1.0.0"
+    },
+    "TotalCharges": {
+      "dtype": "numeric",
+      "description": "Auto\u2011registered feature 'TotalCharges'",
+      "version": "1.0.0"
+    },
+    "Churn": {
+      "dtype": "numeric",
+      "description": "Binary target: 1 if churned, else 0",
+      "version": "1.0.0"
+    },
+    "tenure_years": {
+      "dtype": "numeric",
+      "description": "Customer tenure in years",
+      "version": "1.0.0"
+    },
+    "services_count": {
+      "dtype": "numeric",
+      "description": "Count of active services (Yes=1)",
+      "version": "1.0.0"
+    },
+    "TotalChargesImputed": {
+      "dtype": "numeric",
+      "description": "Auto\u2011registered feature 'TotalChargesImputed'",
+      "version": "1.0.0"
+    },
+    "total_spend": {
+      "dtype": "numeric",
+      "description": "Total lifetime spend (from TotalCharges or estimate)",
+      "version": "1.0.0"
+    },
+    "avg_monthly_spend": {
+      "dtype": "numeric",
+      "description": "Average monthly spend (total_spend / tenure)",
+      "version": "1.0.0"
+    },
+    "is_long_term_contract": {
+      "dtype": "numeric",
+      "description": "1 if Contract is One/Two year",
+      "version": "1.0.0"
+    },
+    "is_paperless": {
+      "dtype": "numeric",
+      "description": "1 if PaperlessBilling == Yes",
+      "version": "1.0.0"
+    },
+    "is_auto_pay": {
+      "dtype": "numeric",
+      "description": "1 if PaymentMethod contains 'automatic'",
+      "version": "1.0.0"
+    }
+  }
+}

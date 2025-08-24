@@ -1,0 +1,140 @@
+[2025-08-24T11:55:16.018-0500] {processor.py:157} INFO - Started process (PID=87777) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:55:16.021-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T11:55:16.022-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:55:16.021-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:55:16.023-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:55:16.022-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 3, in <module>
+    from airflow.providers.standard.operators.bash import BashOperator
+ModuleNotFoundError: No module named 'airflow.providers.standard'
+[2025-08-24T11:55:16.023-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:55:16.078-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.059 seconds
+[2025-08-24T11:56:49.523-0500] {processor.py:157} INFO - Started process (PID=88355) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:56:49.526-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T11:56:49.526-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:56:49.526-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:56:49.527-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:56:49.526-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 3, in <module>
+    from airflow.providers.standard.operators.bash import BashOperator
+ModuleNotFoundError: No module named 'airflow.providers.standard'
+[2025-08-24T11:56:49.527-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:56:49.577-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.055 seconds
+[2025-08-24T11:58:22.470-0500] {processor.py:157} INFO - Started process (PID=88675) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:58:22.474-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T11:58:22.474-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:58:22.474-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:58:22.475-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:58:22.474-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 3, in <module>
+    from airflow.providers.standard.operators.bash import BashOperator
+ModuleNotFoundError: No module named 'airflow.providers.standard'
+[2025-08-24T11:58:22.475-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:58:22.526-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.057 seconds
+[2025-08-24T11:59:14.447-0500] {processor.py:157} INFO - Started process (PID=88873) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:59:14.451-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T11:59:14.451-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:59:14.451-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:59:14.463-0500] {logging_mixin.py:151} INFO - [2025-08-24T11:59:14.462-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T11:59:14.463-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T11:59:14.512-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.065 seconds
+[2025-08-24T12:00:05.316-0500] {processor.py:157} INFO - Started process (PID=89048) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:00:05.320-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T12:00:05.320-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:00:05.320-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:00:05.334-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:00:05.333-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T12:00:05.334-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:00:05.389-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.073 seconds
+[2025-08-24T12:00:52.558-0500] {processor.py:157} INFO - Started process (PID=89251) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:00:52.562-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T12:00:52.562-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:00:52.562-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:00:52.574-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:00:52.573-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T12:00:52.574-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:00:52.621-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.063 seconds
+[2025-08-24T12:01:38.944-0500] {processor.py:157} INFO - Started process (PID=89441) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:01:38.947-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T12:01:38.947-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:01:38.947-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:01:38.958-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:01:38.958-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T12:01:38.958-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:01:39.008-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.064 seconds
+[2025-08-24T12:02:24.583-0500] {processor.py:157} INFO - Started process (PID=89594) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:02:24.586-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T12:02:24.586-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:02:24.586-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:02:24.598-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:02:24.597-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T12:02:24.598-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:02:24.646-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.064 seconds
+[2025-08-24T12:04:23.155-0500] {processor.py:157} INFO - Started process (PID=90767) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:04:23.158-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T12:04:23.158-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:04:23.158-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:04:23.169-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:04:23.169-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T12:04:23.169-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:04:23.217-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.062 seconds
+[2025-08-24T12:05:42.111-0500] {processor.py:157} INFO - Started process (PID=91306) to work on /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:05:42.120-0500] {processor.py:829} INFO - Processing file /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py for tasks to queue
+[2025-08-24T12:05:42.120-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:05:42.120-0500] {dagbag.py:539} INFO - Filling up the DagBag from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:05:42.499-0500] {logging_mixin.py:151} INFO - [2025-08-24T12:05:42.498-0500] {dagbag.py:347} ERROR - Failed to import: /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+Traceback (most recent call last):
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/.venv/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py", line 5, in <module>
+    from airflow.providers.papermill.operators.papermill import PapermillOperator
+ModuleNotFoundError: No module named 'airflow.providers.papermill'
+[2025-08-24T12:05:42.499-0500] {processor.py:841} WARNING - No viable dags retrieved from /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py
+[2025-08-24T12:05:42.555-0500] {processor.py:179} INFO - Processing /Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/airflow_home/dags/orchestrate.py took 0.444 seconds

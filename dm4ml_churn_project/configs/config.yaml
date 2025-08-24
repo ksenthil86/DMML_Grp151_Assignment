@@ -1,0 +1,28 @@
+# Central configuration for local churn pipeline
+kaggle:
+  dataset: "telco_churn_kaggle"
+  expected_csv_glob: "*Telco*Churn*.csv"   # fallback to find the CSV
+
+huggingface:
+  dataset: "customer_churn_hf.csv"
+  split: "train"
+
+paths:
+  raw_kaggle_root: "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/data/rawfinal/kaggle/20250823_162917/"
+  raw_hf_root: "/Users/senthilkumarkuppan/Downloads/dm4ml_churn_project/data/rawfinal/huggingface/20250823_162917/"
+  silver_root: "data/silver"
+  gold_root: "data/gold"
+  ge_root: "ge"
+  models_dir: "models"
+  reports_dir: "reports"
+  logs_dir: "logs"
+
+training:
+  target: "churn"          # unified lowercase target column
+  test_size: 0.2
+  random_state: 42
+  model:
+    type: "logreg"         # options: logreg, xgboost (if you add xgboost to reqs)
+    C: 1.0
+    max_iter: 200
+    class_weight: "balanced"
